@@ -19,3 +19,6 @@ Therefore, the business needs to understand:
 - Are there products that are underperforming?
 - How can the business improve its pricing, marketing, and inventory decisions?
 - Which geographical markets offer growth opportunities?
+
+### 1.3 Dataset description and information
+
